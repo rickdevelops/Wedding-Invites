@@ -861,6 +861,28 @@ h2.tx {
   align-items: start;
   margin: calc(0.8 * var(--q) * var(--u, 1)) calc(-2.4 * var(--q) * var(--u, 1)) calc(1 * var(--q) * var(--u, 1));
 }
+.inv-parents-b {
+  display: grid;
+  grid-template-columns: minmax(0, calc(90 * var(--q) * var(--u, 1)));
+  justify-content: center;
+  align-items: flex-start;
+}
+.inv-parents-b .inv-par {
+  grid-column: 1;
+  grid-row: 2;
+  text-align: center;
+}
+.inv-parents-b .inv-parent-rule {
+  grid-column: 1;
+  grid-row: 1;
+  width: 100%;
+  margin: calc(0.9 * var(--q) * var(--u, 1)) 0 calc(1.2 * var(--q) * var(--u, 1)) !important;
+}
+.inv-parents-b .inv-host,
+.inv-parents-b .inv-p,
+.inv-parents-b .inv-name {
+  text-align: center;
+}
 .inv-mid {
   display: flex;
   flex-direction: column;
@@ -2861,6 +2883,9 @@ html[data-lang="en"] .inv-cell span {
 html[data-lang="en"] .inv-parents .inv-p,
 html[data-lang="en"] .inv-parents .inv-host {
   font-size-adjust: 0.42;
+}
+html[data-lang="en"] .inv-parents-b .inv-host {
+  white-space: nowrap;
 }
 html[data-lang="en"] .inv-quote,
 html[data-lang="en"] .inv-by {
